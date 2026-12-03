@@ -1,4 +1,4 @@
 [tools]
-hk = "2.14.0"
+hk = "2.15.0"
 rust = { version = "1.100.1", components = "rustfmt,clippy" }
 yamllint = "1.38.0"
